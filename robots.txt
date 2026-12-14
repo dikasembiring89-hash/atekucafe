@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /staff/
+Disallow: /auth/
+Disallow: /setup_admin.php
